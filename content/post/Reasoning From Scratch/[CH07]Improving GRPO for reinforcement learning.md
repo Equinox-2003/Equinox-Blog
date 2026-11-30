@@ -1,6 +1,6 @@
 ---
 title: "[CH07]Improving GRPO for reinforcement learning"
-description: ""
+description: "完整的 GRPO 实现"
 date: 2026-11-16T14:34:14+08:00
 lastmod: 2026-11-16T14:34:14+08:00
 draft: false
