@@ -2,7 +2,7 @@ user:
   id: "1214444"
   profile: "https://bangumi.tv/user/1214444"
   timeline_url: "https://bangumi.tv/user/1214444/timeline"
-  updated_at: "2026-12-18"
+  updated_at: "2026-12-19"
 categories:
   anime:
     key: "anime"
@@ -270,7 +270,7 @@ categories:
         status: "collect"
         status_label: "看过"
         date: "2026-7-13"
-        rating: 9
+        rating: 10
       - subject_id: "547888"
         title: "Re：从零开始的异世界生活 第四季 丧失篇"
         original_title: "Re:ゼロから始める異世界生活 4th season 喪失編"
